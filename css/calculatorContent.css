@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    min-height: 70vh;
+    margin-top: 130px;
+}
+.calcback {
+    max-width: max-content;
+    max-height: max-content;
+    background-color: var(--first-color);
+    box-shadow: 3px 3px 18px var(--text-color-two);
+    margin: auto;
+    padding: 30px;
+    font-family: 'Segoe UI Light';
+    display: block;
+    border-radius: 35px;
+}
+.calcback tr td button {
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: var(--fourth-color);
+    color: var(--text-color-one);
+    margin: 0.5px;
+    font-size: 30px;
+    border-radius: 13px;
+    border: none;
+}
+.calcback tr td button:hover {
+    background-color: var(--third-color);
+    transition: 0.5s;
+}
+#calcresult {
+    width: 100%;
+    height: 80px;
+    background-color: var(--fifth-color);
+    margin-bottom: 15px;
+    font-size: 30px;
+    text-align: center;
+    line-height: 70px;
+    border-radius: 15px;
+    display: block;
+    overflow-x: scroll;
+    overflow: hidden;
+    max-width: 290px;
+    font-family: 'Segoe UI Light';
+}
+#result::before {
+    transition: 0.5s;
+}
+@media screen and (max-width: 768px) {
+    .calcback tr td button {
+        width:50px;
+        height: 50px;
+        font-size: 25px;
+    }
+}
+@media screen and (max-width: 431px) {
+    #result {
+        max-width: 210px;
+    }
+    #calcresult {
+        max-width: 210px;
+    }
+}

@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Segoe UI Light';
+    src: url('../font/segoe-ui-light.ttf');
+}
+body {
+    font-family: 'Segoe UI Light';
+}
+.navheader {
+    height: 100px;
+    background-color: var(--first-color);
+    box-shadow: 0 3px 18px var(--text-color-two);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.navbox {
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1292px;
+}
+.navlogo {
+    background-color: var(--fifth-color);
+    margin: 25px 10px;
+    color: var(--text-color-one);
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bolder;
+    line-height: 25px;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 7px;
+}
+@media screen and (max-width: 872px) {
+    .navheader {
+        height: 70px;
+    }
+    .navbox {
+        margin-left: 20px;
+        margin-top: 5px;
+    }
+    .navlogo {
+        margin: 10px 0;
+        font-size: 25px;
+        line-height: 20px;
+    }
+}
